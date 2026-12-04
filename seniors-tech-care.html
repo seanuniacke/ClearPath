@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kindred Tech Care | Friendly Digital Safety & Tech Help for Adults 50+</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Fraunces', 'serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FFFDF9',
+              100: '#FAF5EC',
+              200: '#F2E8D5',
+            },
+            berry: {
+              50: '#FFF1F2',
+              100: '#FFE4E6',
+              500: '#E11D48',
+              600: '#BE123C',
+              700: '#9F1239',
+            },
+            forest: {
+              700: '#1B4332',
+              800: '#132A1E',
+              900: '#0D1F16',
+            },
+            marigold: {
+              100: '#FEF3C7',
+              400: '#FBBF24',
+              500: '#F59E0B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-size: 18px; line-height: 1.7; color: #1C1917; background-color: #FFFDF9; }
+  </style>
+</head>
+<body class="antialiased selection:bg-berry-100 selection:text-berry-700">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur border-b border-cream-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-22 py-4 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0">
+        <div class="w-11 h-11 rounded-full bg-berry-600 text-white flex items-center justify-center font-serif font-bold text-xl shadow-sm">
+          K
+        </div>
+        <div>
+          <span class="font-serif font-bold text-xl sm:text-2xl text-forest-800 tracking-tight block leading-none whitespace-nowrap">Kindred Tech Care</span>
+          <span class="text-xs font-semibold text-stone-500 tracking-wide whitespace-nowrap">Patient Digital Safety for 50+</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-7 text-base font-semibold text-stone-700 whitespace-nowrap">
+        <a href="#how-it-works" class="hover:text-berry-600 transition">How It Works</a>
+        <a href="#packages" class="hover:text-berry-600 transition">Workshops &amp; Checkups</a>
+        <a href="#helpers" class="hover:text-berry-600 transition">Hands-On Helpers</a>
+        <a href="#topics" class="hover:text-berry-600 transition">What We Cover</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-6 py-3 rounded-full bg-berry-600 text-white font-semibold text-base hover:bg-berry-700 transition shadow-sm whitespace-nowrap">
+          Ask a Question / Join Pilot
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          onclick="toggleMobileMenu()"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open menu"
+          class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-full border border-cream-200 bg-cream-100 text-forest-800 hover:bg-cream-200 transition"
+        >
+          <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-t border-cream-200 shadow-xl">
+      <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col space-y-2">
+        <a href="#how-it-works" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl text-lg font-semibold text-stone-800 hover:bg-cream-100">How It Works</a>
+        <a href="#packages" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl text-lg font-semibold text-stone-800 hover:bg-cream-100">Workshops &amp; Checkups</a>
+        <a href="#helpers" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl text-lg font-semibold text-stone-800 hover:bg-cream-100">Hands-On Helpers</a>
+        <a href="#topics" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl text-lg font-semibold text-stone-800 hover:bg-cream-100">What We Cover</a>
+        <div class="pt-3">
+          <a href="#contact" onclick="closeMobileMenu()" class="block w-full text-center px-6 py-4 rounded-full bg-berry-600 text-white font-bold text-lg shadow-sm">
+            Ask a Question / Join Pilot
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Warm Editorial Hero (Strawberry.me Inspired) -->
+  <section class="pt-12 pb-20 lg:pt-20 lg:pb-24 bg-gradient-to-b from-cream-100 to-cream-50 border-b border-cream-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-marigold-100 text-stone-900 text-sm font-bold mb-6">
+            <span>☀️</span> Friendly, Jargon-Free Tech Safety for Adults 50+
+          </div>
+          <h1 class="font-serif font-bold text-4xl sm:text-5xl lg:text-[54px] text-forest-800 leading-[1.12] tracking-tight mb-6">
+            Feel calm, confident, and safe every time you go online.
+          </h1>
+          <p class="text-lg sm:text-xl text-stone-700 mb-8 max-w-2xl leading-relaxed">
+            You call a pro once a year to check your furnace. Your phone, online banking, email, and home Wi-Fi deserve the exact same peace-of-mind checkup—explained warmly in plain English, never rushed.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#packages" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-berry-600 text-white font-bold text-lg hover:bg-berry-700 transition shadow-md">
+              See Checkups &amp; Workshops
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-forest-800 font-bold text-lg hover:bg-cream-100 transition border-2 border-cream-200">
+              Help Shape Our Pilot
+            </a>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-x-7 gap-y-2 text-base font-semibold text-forest-700">
+            <span>✓ No confusing tech talk</span>
+            <span>✓ No scare tactics</span>
+            <span>✓ Optional vetted setup help</span>
+          </div>
+        </div>
+
+        <!-- Soft Rounded Feature Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-[2rem] border border-cream-200 p-7 sm:p-9 shadow-lg shadow-stone-200/50">
+            <div class="w-12 h-12 rounded-2xl bg-berry-50 text-berry-600 flex items-center justify-center text-2xl font-bold mb-5">
+              🏡
+            </div>
+            <h2 class="font-serif font-bold text-2xl text-forest-800 mb-3">
+              Sound familiar?
+            </h2>
+            <ul class="space-y-3.5 text-stone-700 text-base mb-6">
+              <li class="flex items-start gap-3">
+                <span class="text-berry-600 font-bold mt-0.5">•</span>
+                <span>“I got a strange text about a package or my bank and wasn’t sure if it was real.”</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-berry-600 font-bold mt-0.5">•</span>
+                <span>“I have passwords written on scraps of paper and worry about online banking.”</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-berry-600 font-bold mt-0.5">•</span>
+                <span>“When I ask my kids for help, they tap five buttons in ten seconds and hand my phone back without showing me why.”</span>
+              </li>
+            </ul>
+            <div class="p-4 rounded-2xl bg-cream-100 border border-cream-200 text-forest-800 text-sm font-medium">
+              <strong>Our promise:</strong> We sit beside you, explain the “why” using everyday examples, and leave you with a simple printed guide.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works (Warm 3-Step Cards) -->
+  <section id="how-it-works" class="py-16 lg:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-sm font-bold uppercase tracking-wider text-berry-600 block mb-2">Simple &amp; Stress-Free</span>
+        <h2 class="font-serif font-bold text-3xl sm:text-4xl text-forest-800 mb-4">How we help you protect what matters</h2>
+        <p class="text-stone-600 text-lg">
+          Whether you prefer learning with friends at a local workshop or having a quiet 1-on-1 checkup at home, you are always in control.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-cream-100/70 rounded-[1.75rem] p-8 border border-cream-200">
+          <div class="w-11 h-11 rounded-full bg-forest-800 text-white font-serif font-bold text-lg flex items-center justify-center mb-5">1</div>
+          <h3 class="font-serif font-bold text-2xl text-forest-800 mb-3">Learn in Plain English</h3>
+          <p class="text-stone-700 text-base">
+            We replace intimidating computer jargon with everyday analogies—like comparing two-factor authentication to having both a doorknob lock and a deadbolt.
+          </p>
+        </div>
+
+        <div class="bg-cream-100/70 rounded-[1.75rem] p-8 border border-cream-200">
+          <div class="w-11 h-11 rounded-full bg-forest-800 text-white font-serif font-bold text-lg flex items-center justify-center mb-5">2</div>
+          <h3 class="font-serif font-bold text-2xl text-forest-800 mb-3">Spot Your Real Risks</h3>
+          <p class="text-stone-700 text-base">
+            We check the simple things criminals actually look for: outdated phones, reused passwords, unguarded Facebook settings, and unlocked home Wi-Fi or cameras.
+          </p>
+        </div>
+
+        <div class="bg-cream-100/70 rounded-[1.75rem] p-8 border border-cream-200">
+          <div class="w-11 h-11 rounded-full bg-forest-800 text-white font-serif font-bold text-lg flex items-center justify-center mb-5">3</div>
+          <h3 class="font-serif font-bold text-2xl text-forest-800 mb-3">Optional Hands-On Setup</h3>
+          <p class="text-stone-700 text-base">
+            Don’t want to configure apps or routers yourself? Book one of our vetted local university tech helpers to set things up right beside you.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages & Pricing (CAD) -->
+  <section id="packages" class="py-16 lg:py-24 bg-cream-100 border-y border-cream-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-sm font-bold uppercase tracking-wider text-berry-600 block mb-2">Clear, Flat-Rate Pricing (CAD)</span>
+        <h2 class="font-serif font-bold text-3xl sm:text-4xl text-forest-800 mb-3">Preliminary Workshops &amp; Safety Checkups</h2>
+        <p class="text-stone-700 text-lg">
+          No open-ended hourly bills. Choose a friendly group session or a private checkup—and let us know what you think of these pilot options.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-[2rem] p-8 border border-cream-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-cream-100 text-forest-800 text-xs font-bold uppercase tracking-wider mb-4">
+              Group Workshop
+            </span>
+            <h3 class="font-serif font-bold text-2xl text-forest-800 mb-2">Community &amp; Club Session</h3>
+            <p class="text-3xl font-extrabold text-stone-900 mb-1">$50 <span class="text-base font-medium text-stone-500">/ person</span></p>
+            <p class="text-sm text-stone-500 mb-6">Or $599 flat rate for clubs, churches &amp; seniors centres (up to 20 guests)</p>
+            <ul class="space-y-3 text-stone-700 text-base mb-8">
+              <li>✓ Relaxed 2-hour presentation + open Q&amp;A</li>
+              <li>✓ Real examples of text, email &amp; AI voice scams</li>
+              <li>✓ Large-print Quick Reference Guide to keep by your desk</li>
+              <li>✓ Bring your phone or tablet for general questions</li>
+            </ul>
+          </div>
+          <a href="#contact" onclick="preselectOption('Community & Club Workshop ($50/person)')" class="block text-center py-3.5 px-6 rounded-full border-2 border-berry-600 text-berry-600 font-bold hover:bg-berry-50 transition">
+            Inquire About a Group Session
+          </a>
+        </div>
+
+        <!-- Card 2 (Featured) -->
+        <div class="bg-white rounded-[2rem] p-8 border-2 border-berry-600 flex flex-col justify-between shadow-lg relative">
+          <span class="absolute -top-3.5 right-7 bg-berry-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full">
+            Most Popular
+          </span>
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-berry-50 text-berry-700 text-xs font-bold uppercase tracking-wider mb-4">
+              Private 1-on-1 Checkup
+            </span>
+            <h3 class="font-serif font-bold text-2xl text-forest-800 mb-2">Personal Cyber Safety Checkup</h3>
+            <p class="text-3xl font-extrabold text-stone-900 mb-1">$149 <span class="text-base font-medium text-stone-500">flat fee</span></p>
+            <p class="text-sm text-stone-500 mb-6">90-minute private session (In-home or Zoom)</p>
+            <ul class="space-y-3 text-stone-700 text-base mb-8">
+              <li>✓ Full review of your phone, tablet &amp; computer updates</li>
+              <li>✓ Online banking, email &amp; Facebook privacy check</li>
+              <li>✓ Plain-English password &amp; two-step login plan</li>
+              <li>✓ Written, step-by-step 1-page action checklist</li>
+            </ul>
+          </div>
+          <a href="#contact" onclick="preselectOption('Personal Cyber Safety Checkup ($149)')" class="block text-center py-3.5 px-6 rounded-full bg-berry-600 text-white font-bold hover:bg-berry-700 transition shadow-sm">
+            Request a Pilot Checkup
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-[2rem] p-8 border border-cream-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-marigold-100 text-stone-900 text-xs font-bold uppercase tracking-wider mb-4">
+              Whole-Home Visit
+            </span>
+            <h3 class="font-serif font-bold text-2xl text-forest-800 mb-2">Home Wi-Fi &amp; Camera Checkup</h3>
+            <p class="text-3xl font-extrabold text-stone-900 mb-1">$279 <span class="text-base font-medium text-stone-500">flat fee</span></p>
+            <p class="text-sm text-stone-500 mb-6">Complete in-home digital safety walkthrough</p>
+            <ul class="space-y-3 text-stone-700 text-base mb-8">
+              <li>✓ Everything in the Personal Cyber Safety Checkup</li>
+              <li>✓ Home internet router &amp; Wi-Fi vs. cellular data check</li>
+              <li>✓ Security check on indoor/outdoor cameras (Wyze, Ring, etc.)</li>
+              <li>✓ Eligible for hands-on student setup help</li>
+            </ul>
+          </div>
+          <a href="#contact" onclick="preselectOption('Home Wi-Fi & Camera Checkup ($279)')" class="block text-center py-3.5 px-6 rounded-full border-2 border-berry-600 text-berry-600 font-bold hover:bg-berry-50 transition">
+            Express Interest
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vetted Student Helper Add-On -->
+  <section id="helpers" class="py-16 lg:py-24 bg-forest-800 text-cream-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-forest-700 text-marigold-400 text-xs font-bold uppercase tracking-wider mb-4">
+            Optional “Done-With-You” Service
+          </span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-white mb-5">
+            Want someone patient to actually set everything up for you?
+          </h2>
+          <p class="text-lg text-cream-200 mb-6 leading-relaxed">
+            Once you understand what needs fixing, you don’t have to wrestle with settings alone. We pair you with a background-checked local university tech student who follows our strict safety checklist while sitting right beside you.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 text-base">
+            <div class="bg-forest-900/70 p-5 rounded-2xl border border-forest-700">
+              <strong class="block text-white mb-1">🛡️ Vetted &amp; Respectful</strong>
+              <span class="text-cream-200 text-sm">Selected specifically for patience, clear communication, and respect—never rushing you.</span>
+            </div>
+            <div class="bg-forest-900/70 p-5 rounded-2xl border border-forest-700">
+              <strong class="block text-white mb-1">🔑 Your Passwords Stay Yours</strong>
+              <span class="text-cream-200 text-sm">You enter your own master passwords. Our strict checklist ensures nobody ever keeps your private logins.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-cream-50 text-stone-900 p-7 sm:p-8 rounded-[2rem] shadow-xl">
+          <h3 class="font-serif font-bold text-2xl text-forest-800 mb-4">Popular Setup Add-Ons</h3>
+          <ul class="space-y-3.5 text-base border-b border-cream-200 pb-5 mb-5">
+            <li class="flex justify-between gap-4"><span>Simple Password Manager Setup</span> <span class="font-bold text-forest-800 shrink-0">$85</span></li>
+            <li class="flex justify-between gap-4"><span>Two-Step Login (MFA) on Bank &amp; Email</span> <span class="font-bold text-forest-800 shrink-0">$75</span></li>
+            <li class="flex justify-between gap-4"><span>Home Router &amp; Camera Privacy Lockdown</span> <span class="font-bold text-forest-800 shrink-0">$110</span></li>
+            <li class="flex justify-between gap-4"><span>Phone, iPad &amp; Computer Update Tune-Up</span> <span class="font-bold text-forest-800 shrink-0">$95</span></li>
+          </ul>
+          <p class="text-xs text-stone-600">
+            *Available after any workshop or checkup so you always understand every change being made to your devices.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Plain-English Topics -->
+  <section id="topics" class="py-16 lg:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-sm font-bold uppercase tracking-wider text-berry-600 block mb-2">Our Curriculum</span>
+        <h2 class="font-serif font-bold text-3xl sm:text-4xl text-forest-800 mb-3">Six everyday topics we make easy</h2>
+        <p class="text-stone-600 text-lg">No prior computer expertise needed—just curiosity and a desire to feel safer online.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-[1.5rem] border border-cream-200 shadow-sm">
+          <h3 class="font-serif font-bold text-xl text-forest-800 mb-2">1. Passwords Made Simple</h3>
+          <p class="text-stone-600 text-base">How to stop reusing the same password everywhere without memorizing 50 complicated codes.</p>
+        </div>
+        <div class="bg-white p-7 rounded-[1.5rem] border border-cream-200 shadow-sm">
+          <h3 class="font-serif font-bold text-xl text-forest-800 mb-2">2. Two-Step Login (MFA)</h3>
+          <p class="text-stone-600 text-base">Adding a quick text or app check so a stolen password alone can never unlock your bank or email.</p>
+        </div>
+        <div class="bg-white p-7 rounded-[1.5rem] border border-cream-200 shadow-sm">
+          <h3 class="font-serif font-bold text-xl text-forest-800 mb-2">3. Spotting Scams &amp; AI Calls</h3>
+          <p class="text-stone-600 text-base">Red flags in fake delivery texts, Facebook Marketplace messages, and modern AI voice-cloning phone calls.</p>
+        </div>
+        <div class="bg-white p-7 rounded-[1.5rem] border border-cream-200 shadow-sm">
+          <h3 class="font-serif font-bold text-xl text-forest-800 mb-2">4. Wi-Fi vs. Cellular Data</h3>
+          <p class="text-stone-600 text-base">Knowing when your phone is using home Wi-Fi or mobile data, and how to stay safe in coffee shops or hotels.</p>
+        </div>
+        <div class="bg-white p-7 rounded-[1.5rem] border border-cream-200 shadow-sm">
+          <h3 class="font-serif font-bold text-xl text-forest-800 mb-2">5. Home Cameras &amp; Routers</h3>
+          <p class="text-stone-600 text-base">Making sure indoor cameras (like Wyze or Ring) and home Wi-Fi routers are locked against unwanted viewers.</p>
+        </div>
+        <div class="bg-white p-7 rounded-[1.5rem] border border-cream-200 shadow-sm">
+          <h3 class="font-serif font-bold text-xl text-forest-800 mb-2">6. Updates &amp; Everyday AI</h3>
+          <p class="text-stone-600 text-base">Why those phone and computer update reminders protect you—plus safe, helpful ways to try AI tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback & Pilot Interest Form -->
+  <section id="contact" class="py-16 lg:py-24 bg-cream-100 border-t border-cream-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-[2rem] border border-cream-200 p-7 sm:p-11 shadow-md">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-berry-50 text-berry-700 text-xs font-bold uppercase tracking-wider mb-3">
+          Early Feedback &amp; Pilot List
+        </span>
+        <h2 class="font-serif font-bold text-3xl text-forest-800 mb-3">Would this be helpful for you or your parents?</h2>
+        <p class="text-stone-600 text-base mb-8">
+          We are currently sharing this idea with families and community groups before launching. Tell us what you think of the topics and pricing, or join our pilot waitlist.
+        </p>
+
+        <form onsubmit="handleSubmit(event)" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="name" class="block text-sm font-bold text-stone-800 mb-1.5">Your Name</label>
+              <input type="text" id="name" required placeholder="Margaret Wilson" class="w-full px-4 py-3.5 rounded-2xl border border-stone-300 bg-cream-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-berry-500" />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-bold text-stone-800 mb-1.5">Email Address</label>
+              <input type="email" id="email" required placeholder="margaret@example.ca" class="w-full px-4 py-3.5 rounded-2xl border border-stone-300 bg-cream-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-berry-500" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="role" class="block text-sm font-bold text-stone-800 mb-1.5">I am reaching out as...</label>
+              <select id="role" class="w-full px-4 py-3.5 rounded-2xl border border-stone-300 bg-cream-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-berry-500">
+                <option value="An adult 50+ looking for myself">An adult 50+ looking for myself</option>
+                <option value="A family member helping parents">A family member helping parents</option>
+                <option value="A community centre / club organizer">A community centre / club organizer</option>
+              </select>
+            </div>
+            <div>
+              <label for="option" class="block text-sm font-bold text-stone-800 mb-1.5">Session of Interest</label>
+              <select id="option" class="w-full px-4 py-3.5 rounded-2xl border border-stone-300 bg-cream-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-berry-500">
+                <option value="Personal Cyber Safety Checkup ($149)">Personal Cyber Safety Checkup ($149)</option>
+                <option value="Community & Club Workshop ($50/person)">Community &amp; Club Workshop ($50/person)</option>
+                <option value="Home Wi-Fi & Camera Checkup ($279)">Home Wi-Fi &amp; Camera Checkup ($279)</option>
+                <option value="Just sharing thoughts on the idea">Just sharing thoughts on the idea</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="notes" class="block text-sm font-bold text-stone-800 mb-1.5">Your Questions or Feedback</label>
+            <textarea id="notes" rows="4" placeholder="What tech worry would you love peace of mind about? Does this pricing feel fair?" class="w-full px-4 py-3.5 rounded-2xl border border-stone-300 bg-cream-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-berry-500"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 px-6 rounded-full bg-berry-600 text-white font-bold text-lg hover:bg-berry-700 transition shadow-md">
+            Send Feedback / Join Pilot List
+          </button>
+        </form>
+
+        <div id="success-box" class="hidden mt-6 p-5 rounded-2xl bg-cream-100 border border-cream-200 text-forest-800">
+          <p class="font-bold text-lg mb-1">Thank you so much!</p>
+          <p class="text-sm">Your email draft has been opened. If it didn’t open automatically, you can write directly to <a href="mailto:hello@example.ca" class="underline font-bold text-berry-600">hello@example.ca</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-forest-900 text-cream-200 py-10 text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <span class="font-serif font-bold text-white text-lg">Kindred Tech Care</span> • Friendly Digital Safety for Adults 50+
+      </div>
+      <div>
+        © 2026 Kindred Tech Care. Plain-English Guidance &amp; Peace of Mind.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const openIcon = document.getElementById('icon-hamburger');
+      const closeIcon = document.getElementById('icon-close');
+      const isHidden = menu.classList.contains('hidden');
+
+      menu.classList.toggle('hidden', !isHidden);
+      openIcon.classList.toggle('hidden', isHidden);
+      closeIcon.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+      document.getElementById('icon-hamburger').classList.remove('hidden');
+      document.getElementById('icon-close').classList.add('hidden');
+      document.getElementById('mobile-menu-btn').setAttribute('aria-expanded', 'false');
+    }
+
+    function preselectOption(val) {
+      const select = document.getElementById('option');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === val) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const role = document.getElementById('role').value;
+      const option = document.getElementById('option').value;
+      const notes = document.getElementById('notes').value;
+
+      const subject = encodeURIComponent(`Kindred Tech Care Pilot Inquiry: ${option}`);
+      const body = encodeURIComponent(`Name: ${name}
+Email: ${email}
+Role: ${role}
+Interest: ${option}
+
+Notes:
+${notes}`);
+
+      document.getElementById('success-box').classList.remove('hidden');
+      window.location.href = `mailto:hello@example.ca?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>

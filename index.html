@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClearPath Cyber | Plain-English Cybersecurity for Individuals 50+ & Small Businesses</title>
+  <title>Northbridge Cyber Advisory | Practical Cybersecurity & Risk Readiness for SMBs</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,17 +17,18 @@
             display: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
-            brand: {
-              50: '#f0f5fa',
-              100: '#dce8f4',
-              600: '#1d4ed8',
-              700: '#1e40af',
-              800: '#1e3a8a',
-              900: '#0f172a',
+            navy: {
+              800: '#16243E',
+              900: '#0B1324',
+              950: '#060B16',
             },
-            accent: {
-              500: '#0d9488',
-              600: '#0f766e',
+            cobalt: {
+              600: '#1D4ED8',
+              700: '#1E40AF',
+            },
+            emerald: {
+              600: '#059669',
+              700: '#047857',
             }
           }
         }
@@ -36,48 +37,46 @@
   </script>
   <style>
     html { scroll-behavior: smooth; }
-    body { font-size: 17px; line-height: 1.65; color: #1e293b; }
+    body { font-size: 16.5px; line-height: 1.65; color: #1E293B; }
   </style>
 </head>
-<body class="bg-slate-50 antialiased selection:bg-brand-100 selection:text-brand-900">
+<body class="bg-slate-50 antialiased selection:bg-blue-100 selection:text-navy-900">
 
   <!-- Top Navigation -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/90">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-      <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 shrink-0">
-        <div class="w-10 h-10 rounded-xl bg-brand-800 text-white flex items-center justify-center font-display font-bold text-xl shadow-sm shrink-0">
-          CP
+        <div class="w-10 h-10 rounded-lg bg-navy-900 text-white flex items-center justify-center font-display font-bold text-lg tracking-tight shadow-sm">
+          NB
         </div>
         <div>
-          <span class="font-display font-bold text-lg sm:text-xl text-slate-900 tracking-tight block leading-none whitespace-nowrap">ClearPath Cyber</span>
-          <span class="text-[11px] sm:text-xs font-medium text-slate-500 tracking-wide uppercase whitespace-nowrap">Practical Digital Safety</span>
+          <span class="font-display font-bold text-lg sm:text-xl text-navy-900 tracking-tight block leading-none whitespace-nowrap">Northbridge Cyber</span>
+          <span class="text-[11px] font-semibold text-slate-500 tracking-widest uppercase whitespace-nowrap">SMB Risk &amp; Readiness</span>
         </div>
       </a>
 
-      <!-- Desktop Navigation (shown at lg / 1024px+ so links never collide on tablets or mid-size windows) -->
-      <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[15px] font-medium text-slate-700 whitespace-nowrap">
-        <a href="#why" class="hover:text-brand-700 transition">Why This Matters</a>
-        <a href="#services" class="hover:text-brand-700 transition">Workshops &amp; Reviews</a>
-        <a href="#concierge" class="hover:text-brand-700 transition">Hands-On Setup</a>
-        <a href="#curriculum" class="hover:text-brand-700 transition">What You Learn</a>
+      <!-- Desktop Nav (lg+ prevents mid-screen overlap) -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600 whitespace-nowrap">
+        <a href="#approach" class="hover:text-navy-900 transition">Our Approach</a>
+        <a href="#engagements" class="hover:text-navy-900 transition">Advisory &amp; Audits</a>
+        <a href="#implementation" class="hover:text-navy-900 transition">Guided Setup</a>
+        <a href="#pillars" class="hover:text-navy-900 transition">Core Controls</a>
       </nav>
 
-      <!-- Desktop CTA & Mobile Menu Button -->
+      <!-- CTA & Mobile Toggle -->
       <div class="flex items-center gap-3 shrink-0">
-        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 lg:px-5 py-2.5 rounded-lg bg-brand-800 text-white font-semibold text-sm lg:text-[15px] hover:bg-brand-700 transition shadow-sm whitespace-nowrap">
-          Share Feedback / Inquire
+        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-navy-900 text-white font-semibold text-sm hover:bg-navy-800 transition shadow-sm whitespace-nowrap">
+          Book Pilot Consult
         </a>
 
-        <!-- Hamburger Button (visible below lg / 1024px) -->
         <button
           id="mobile-menu-btn"
           type="button"
           onclick="toggleMobileMenu()"
           aria-expanded="false"
           aria-controls="mobile-menu"
-          aria-label="Toggle navigation menu"
-          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-slate-300 bg-white text-slate-800 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-600 transition"
+          aria-label="Toggle menu"
+          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-300 bg-white text-navy-900 hover:bg-slate-100 transition"
         >
           <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -89,88 +88,71 @@
       </div>
     </div>
 
-    <!-- Mobile & Tablet Dropdown Menu -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-lg">
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-xl">
       <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col space-y-1">
-        <a href="#why" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-brand-700 transition">
-          Why This Matters
-        </a>
-        <a href="#services" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-brand-700 transition">
-          Workshops &amp; Reviews
-        </a>
-        <a href="#concierge" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-brand-700 transition">
-          Hands-On Setup
-        </a>
-        <a href="#curriculum" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100 hover:text-brand-700 transition">
-          What You Learn
-        </a>
+        <a href="#approach" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100">Our Approach</a>
+        <a href="#engagements" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100">Advisory &amp; Audits</a>
+        <a href="#implementation" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100">Guided Setup</a>
+        <a href="#pillars" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-lg text-base font-semibold text-slate-800 hover:bg-slate-100">Core Controls</a>
         <div class="pt-3 mt-2 border-t border-slate-100">
-          <a href="#contact" onclick="closeMobileMenu()" class="block w-full text-center px-5 py-3.5 rounded-xl bg-brand-800 text-white font-semibold text-base hover:bg-brand-700 transition shadow-sm">
-            Share Feedback / Inquire
+          <a href="#contact" onclick="closeMobileMenu()" class="block w-full text-center px-5 py-3 rounded-lg bg-navy-900 text-white font-semibold text-base">
+            Book Pilot Consult
           </a>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="bg-white border-b border-slate-200 pt-12 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24">
+  <!-- Crisp Executive Hero (Kalnara / Arc & Ember Inspired) -->
+  <section class="bg-white border-b border-slate-200 pt-14 pb-20 lg:pt-20 lg:pb-24">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-7">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-100 text-brand-800 text-xs sm:text-sm font-semibold mb-6">
-            <span class="w-2 h-2 rounded-full bg-accent-500 shrink-0"></span>
-            Pilot Program • Plain-English Cyber Education in Canada
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-slate-100 border border-slate-200 text-navy-900 text-xs font-bold uppercase tracking-wider mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+            Canadian Small Business Cyber Readiness (1–25 Staff)
           </div>
-          <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-900 tracking-tight leading-[1.15] mb-6">
-            Practical cybersecurity for adults 50+ and small businesses—<span class="text-brand-700">without the tech jargon.</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-navy-900 tracking-tight leading-[1.13] mb-6">
+            Practical cybersecurity &amp; staff readiness—without enterprise overhead.
           </h1>
-          <p class="text-base sm:text-xl text-slate-600 mb-8 max-w-2xl leading-relaxed">
-            You hire a technician to inspect your furnace once a year. Your online banking, email, phones, and home Wi-Fi deserve the same calm, straightforward checkup—taught clearly, never rushed.
+          <p class="text-lg text-slate-600 mb-8 max-w-2xl leading-relaxed">
+            Most small businesses don’t need a $4,000/month managed security contract. You need clear risk visibility, MFA and backup verification, and staff who know how to spot invoice and phishing fraud before clicking.
           </p>
-          <div class="flex flex-col sm:flex-row gap-4">
-            <a href="#services" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-brand-800 text-white font-semibold text-base sm:text-lg hover:bg-brand-700 transition shadow-md">
-              Explore Workshops &amp; Checkups
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a href="#engagements" class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-navy-900 text-white font-semibold text-base hover:bg-navy-800 transition shadow-sm">
+              View Fixed-Fee Engagements
             </a>
-            <a href="#contact" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-slate-100 text-slate-800 font-semibold text-base sm:text-lg hover:bg-slate-200 transition border border-slate-300">
-              Help Shape Our Pilot
+            <a href="#contact" class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-white text-navy-900 font-semibold text-base hover:bg-slate-50 transition border border-slate-300">
+              Join Pilot / Share Feedback
             </a>
           </div>
-          <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap gap-x-6 sm:gap-x-8 gap-y-3 text-sm font-medium text-slate-600">
-            <span class="flex items-center gap-2">✓ Zero scare tactics</span>
-            <span class="flex items-center gap-2">✓ Built for non-technical users</span>
-            <span class="flex items-center gap-2">✓ Optional vetted setup help</span>
+          <div class="mt-8 pt-6 border-t border-slate-100 grid grid-cols-3 gap-4 text-xs sm:text-sm font-medium text-slate-600">
+            <div><strong class="block text-navy-900 text-base">Fixed-Scope</strong>Transparent CAD pricing</div>
+            <div><strong class="block text-navy-900 text-base">Vendor-Neutral</strong>No software upsells</div>
+            <div><strong class="block text-navy-900 text-base">Plain-English</strong>Built for busy owners</div>
           </div>
         </div>
 
-        <!-- Right Card: Quick Audience Switcher Preview -->
+        <!-- Executive Risk Snapshot Card -->
         <div class="lg:col-span-5">
-          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-sm">
-            <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Who We Help</p>
-            <div class="space-y-4">
-              <div class="bg-white p-5 rounded-xl border border-slate-200">
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                  <h2 class="font-display font-bold text-lg text-slate-900">Individuals &amp; Adults 50+</h2>
-                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-teal-50 text-teal-800">Personal &amp; Home</span>
-                </div>
-                <p class="text-sm text-slate-600">
-                  Protect your online banking, spot phone &amp; AI voice scams, secure home Wi-Fi and cameras, and organize passwords safely.
-                </p>
+          <div class="bg-navy-900 text-white rounded-2xl p-7 sm:p-8 shadow-xl border border-slate-800">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
+              <span class="text-xs font-bold uppercase tracking-widest text-slate-400">SMB Risk Reality Check</span>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded bg-emerald-600/20 text-emerald-300 border border-emerald-500/30">High-Impact Basics</span>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div class="p-4 rounded-xl bg-navy-800/80 border border-slate-700/80">
+                <p class="font-semibold text-white mb-1">1. Business Email &amp; e-Transfer Fraud</p>
+                <p class="text-slate-300">Fake vendor invoices and CEO impersonation texts remain the #1 financial loss driver for small firms.</p>
               </div>
-              <div class="bg-white p-5 rounded-xl border border-slate-200">
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                  <h2 class="font-display font-bold text-lg text-slate-900">Small Businesses (&lt;20 Staff)</h2>
-                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-brand-50 text-brand-800">Owner-Led</span>
-                </div>
-                <p class="text-sm text-slate-600">
-                  Practical ransomware prevention, staff phishing workshops, two-factor authentication, and cyber-insurance readiness without enterprise bloat.
-                </p>
+              <div class="p-4 rounded-xl bg-navy-800/80 border border-slate-700/80">
+                <p class="font-semibold text-white mb-1">2. Unverified Backups &amp; Ransomware</p>
+                <p class="text-slate-300">Having cloud sync isn’t the same as having an offline, tested backup when a shared workstation gets locked.</p>
               </div>
-              <div class="bg-brand-900 text-white p-5 rounded-xl">
-                <p class="text-sm font-semibold text-brand-100 mb-1">The "Furnace Checkup" Mindset</p>
-                <p class="text-sm text-slate-200">
-                  Most breaches happen from skipped updates, reused passwords, or convincing scam emails—not movie-style hacking. Fixing the basics blocks over 90% of common threats.
-                </p>
+              <div class="p-4 rounded-xl bg-navy-800/80 border border-slate-700/80">
+                <p class="font-semibold text-white mb-1">3. Cyber Insurance Questionnaires</p>
+                <p class="text-slate-300">Insurers increasingly require proof of MFA, staff awareness training, and a basic incident response plan.</p>
               </div>
             </div>
           </div>
@@ -179,175 +161,109 @@
     </div>
   </section>
 
-  <!-- Why This Matters -->
-  <section id="why" class="py-16 lg:py-20">
+  <!-- Approach Section -->
+  <section id="approach" class="py-16 lg:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mb-12">
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mb-4">Why traditional IT advice misses the mark</h2>
-        <p class="text-base sm:text-lg text-slate-600">
-          Most cybersecurity training is built for corporate IT departments—or delivered by busy family members who grab your phone, tap five buttons, and hand it back without explaining what happened.
+        <span class="text-xs font-bold uppercase tracking-widest text-cobalt-600 block mb-2">Why Northbridge</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mb-3">Built for owner-operated businesses, not Fortune 500s</h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Traditional MSPs want long-term monthly retainers, while generic online courses bore your team. We bridge the gap with concise diagnostics, live workshops, and optional guided setup.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6 sm:gap-8">
-        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-brand-50 text-brand-800 font-bold flex items-center justify-center text-xl mb-4">1</div>
-          <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Education First, No Pressure</h3>
-          <p class="text-slate-600 text-base">
-            We focus on understanding <em>why</em> a setting matters using everyday analogies—so you feel confident spotting a fake text or bank alert on your own.
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="bg-white p-7 rounded-xl border border-slate-200 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">01 / Diagnosis</p>
+          <h3 class="font-display font-bold text-xl text-navy-900 mb-2">Independent Risk Baseline</h3>
+          <p class="text-slate-600 text-sm sm:text-base">
+            We assess your actual operational exposure—email authentication, admin privileges, Wi-Fi segmentation, and backups—and hand you a prioritized scorecard.
           </p>
         </div>
-        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-brand-50 text-brand-800 font-bold flex items-center justify-center text-xl mb-4">2</div>
-          <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Clear Outcomes, Not Hourly Clocks</h3>
-          <p class="text-slate-600 text-base">
-            You shouldn't have to guess what a checkup costs. Every group workshop and home or office review has a flat, transparent price and a written checklist.
+        <div class="bg-white p-7 rounded-xl border border-slate-200 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">02 / Human Firewall</p>
+          <h3 class="font-display font-bold text-xl text-navy-900 mb-2">Practical Staff Training</h3>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Interactive 90-minute workshops tailored to how your team actually works—covering phishing, AI voice scams, and safe AI tool usage.
           </p>
         </div>
-        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
-          <div class="w-11 h-11 rounded-lg bg-brand-50 text-brand-800 font-bold flex items-center justify-center text-xl mb-4">3</div>
-          <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Optional Hands-On Follow-Through</h3>
-          <p class="text-slate-600 text-base">
-            Want someone to actually set up your password manager, update your router, or check your indoor cameras? Our vetted student specialists can handle it safely.
+        <div class="bg-white p-7 rounded-xl border border-slate-200 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">03 / Execution</p>
+          <h3 class="font-display font-bold text-xl text-navy-900 mb-2">Vetted Implementation Support</h3>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Need hands-on help rolling out a team password manager, MFA, or router hardening? Our supervised technical specialists execute off a strict checklist.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Services & Interactive Track Switcher -->
-  <section id="services" class="py-16 lg:py-20 bg-white border-y border-slate-200">
+  <!-- Fixed-Fee Engagements (CAD) -->
+  <section id="engagements" class="py-16 lg:py-20 bg-white border-y border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-        <div>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mb-3">Preliminary Programs &amp; Pricing (CAD)</h2>
-          <p class="text-base sm:text-lg text-slate-600 max-w-2xl">
-            Choose a track below to explore our pilot packages. We are actively gathering feedback on these formats and price points.
-          </p>
-        </div>
-
-        <!-- Track Toggle Buttons -->
-        <div class="inline-flex p-1.5 rounded-xl bg-slate-100 border border-slate-200 self-start" role="tablist">
-          <button id="btn-personal" onclick="switchTrack('personal')" class="px-4 sm:px-5 py-2.5 rounded-lg text-sm font-bold bg-brand-800 text-white shadow-sm transition">
-            Individuals &amp; 50+
-          </button>
-          <button id="btn-business" onclick="switchTrack('business')" class="px-4 sm:px-5 py-2.5 rounded-lg text-sm font-bold text-slate-700 hover:text-slate-900 transition">
-            Small Businesses
-          </button>
-        </div>
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-cobalt-600 block mb-2">Pilot Service Packages (CAD)</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mb-3">Straightforward, fixed-fee engagements</h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Every engagement delivers tangible documentation and clear next steps—no surprise invoices or long-term lock-ins.
+        </p>
       </div>
 
-      <!-- Track 1: Personal & 50+ -->
-      <div id="track-personal" class="grid md:grid-cols-3 gap-8">
-        <div class="rounded-2xl border border-slate-200 p-7 flex flex-col justify-between bg-slate-50/60">
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Tier 1 -->
+        <div class="rounded-xl border border-slate-200 p-7 flex flex-col justify-between bg-slate-50/70">
           <div>
-            <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full mb-4">Group Learning</span>
-            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Community &amp; Club Workshop</h3>
-            <p class="text-3xl font-extrabold text-slate-900 mb-1">$50 <span class="text-base font-medium text-slate-500">/ person</span></p>
-            <p class="text-sm text-slate-500 mb-5">Or $599 flat rate for community centres &amp; clubs (up to 20 guests)</p>
-            <ul class="space-y-3 text-slate-700 text-base mb-6">
-              <li>• 2-hour interactive, jargon-free session</li>
-              <li>• Live walkthrough of real text, email &amp; AI voice scams</li>
-              <li>• Printed Quick-Reference Desk Guide to take home</li>
-              <li>• Open Q&amp;A for phones, tablets, and home Wi-Fi</li>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-navy-900 bg-slate-200 px-2.5 py-1 rounded mb-4">Baseline Assessment</span>
+            <h3 class="font-display font-bold text-2xl text-navy-900 mb-2">SMB Cyber Health Check</h3>
+            <p class="text-3xl font-extrabold text-navy-900 mb-1">$399 <span class="text-sm font-medium text-slate-500">CAD flat fee</span></p>
+            <p class="text-xs text-slate-500 mb-5">Recommended starting point for 1–20 staff</p>
+            <ul class="space-y-3 text-slate-700 text-sm sm:text-base mb-7">
+              <li>• Email security, MFA &amp; admin account review</li>
+              <li>• Ransomware backup &amp; recovery verification</li>
+              <li>• Office Wi-Fi, router &amp; payment terminal check</li>
+              <li>• Executive Risk Scorecard &amp; 30-day action plan</li>
             </ul>
           </div>
-          <a href="#contact" onclick="preselectService('Community / Group Workshop ($50/person)')" class="block text-center py-3 px-4 rounded-xl border border-brand-800 text-brand-800 font-semibold hover:bg-brand-50 transition">
-            Express Interest
+          <a href="#contact" onclick="preselectEngagement('SMB Cyber Health Check ($399)')" class="block text-center py-3 px-4 rounded-lg border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-slate-100 transition">
+            Request Pilot Health Check
           </a>
         </div>
 
-        <div class="rounded-2xl border-2 border-brand-800 p-7 flex flex-col justify-between bg-white shadow-md relative">
-          <span class="absolute -top-3.5 right-6 bg-brand-800 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">Most Popular</span>
+        <!-- Tier 2 (Featured) -->
+        <div class="rounded-xl border-2 border-navy-900 p-7 flex flex-col justify-between bg-white shadow-lg relative">
+          <span class="absolute -top-3 right-6 bg-navy-900 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded">Most Requested</span>
           <div>
-            <span class="inline-block text-xs font-bold uppercase tracking-wider text-accent-600 bg-teal-50 px-3 py-1 rounded-full mb-4">1-on-1 Assessment</span>
-            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Personal Cyber Safety Checkup</h3>
-            <p class="text-3xl font-extrabold text-slate-900 mb-1">$149 <span class="text-base font-medium text-slate-500">flat fee</span></p>
-            <p class="text-sm text-slate-500 mb-5">90-minute private review (In-person or Zoom)</p>
-            <ul class="space-y-3 text-slate-700 text-base mb-6">
-              <li>• Review your risk exposure &amp; password habits</li>
-              <li>• Check phone, tablet, and computer update status</li>
-              <li>• Audit banking, email &amp; Facebook security settings</li>
-              <li>• Written, prioritized 1-page action plan</li>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded mb-4">Team Readiness</span>
+            <h3 class="font-display font-bold text-2xl text-navy-900 mb-2">Staff Phishing &amp; Scam Workshop</h3>
+            <p class="text-3xl font-extrabold text-navy-900 mb-1">$699 <span class="text-sm font-medium text-slate-500">CAD flat fee</span></p>
+            <p class="text-xs text-slate-500 mb-5">90-minute live session for up to 15 employees (Onsite or Zoom)</p>
+            <ul class="space-y-3 text-slate-700 text-sm sm:text-base mb-7">
+              <li>• Real-world invoice, e-Transfer &amp; CEO fraud drills</li>
+              <li>• Spotting AI voice cloning &amp; malicious links</li>
+              <li>• Practical guardrails for staff using ChatGPT / AI</li>
+              <li>• Desk reference sheet &amp; attendance certificate for insurers</li>
             </ul>
           </div>
-          <a href="#contact" onclick="preselectService('Personal Cyber Safety Checkup ($149)')" class="block text-center py-3 px-4 rounded-xl bg-brand-800 text-white font-semibold hover:bg-brand-700 transition">
-            Request Pilot Spot
+          <a href="#contact" onclick="preselectEngagement('Staff Phishing & Scam Workshop ($699)')" class="block text-center py-3 px-4 rounded-lg bg-navy-900 text-white font-semibold text-sm hover:bg-navy-800 transition">
+            Inquire About Team Training
           </a>
         </div>
 
-        <div class="rounded-2xl border border-slate-200 p-7 flex flex-col justify-between bg-slate-50/60">
+        <!-- Tier 3 -->
+        <div class="rounded-xl border border-slate-200 p-7 flex flex-col justify-between bg-slate-50/70">
           <div>
-            <span class="inline-block text-xs font-bold uppercase tracking-wider text-slate-700 bg-slate-200 px-3 py-1 rounded-full mb-4">Whole-Home Audit</span>
-            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Home Network &amp; Smart Device Review</h3>
-            <p class="text-3xl font-extrabold text-slate-900 mb-1">$279 <span class="text-base font-medium text-slate-500">flat fee</span></p>
-            <p class="text-sm text-slate-500 mb-5">Comprehensive in-home checkup &amp; setup guidance</p>
-            <ul class="space-y-3 text-slate-700 text-base mb-6">
-              <li>• Everything in the Personal Safety Checkup</li>
-              <li>• Home router, Wi-Fi vs. cellular data &amp; guest network check</li>
-              <li>• Security review of indoor/outdoor cameras (e.g., Wyze, Ring)</li>
-              <li>• Optional add-on: Vetted student specialist to apply fixes</li>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-cobalt-700 bg-blue-50 px-2.5 py-1 rounded mb-4">Policy &amp; Insurance</span>
+            <h3 class="font-display font-bold text-2xl text-navy-900 mb-2">Cyber Insurance &amp; Policy Starter</h3>
+            <p class="text-3xl font-extrabold text-navy-900 mb-1">$799 <span class="text-sm font-medium text-slate-500">CAD flat fee</span></p>
+            <p class="text-xs text-slate-500 mb-5">Complete baseline audit + essential governance docs</p>
+            <ul class="space-y-3 text-slate-700 text-sm sm:text-base mb-7">
+              <li>• Everything in the SMB Cyber Health Check</li>
+              <li>• 1-page Incident Response Plan (“First 60 Minutes”)</li>
+              <li>• Tailored Password, MFA &amp; Acceptable Use policies</li>
+              <li>• Guided review for cyber insurance renewal forms</li>
             </ul>
           </div>
-          <a href="#contact" onclick="preselectService('Home Network & Smart Device Review ($279)')" class="block text-center py-3 px-4 rounded-xl border border-brand-800 text-brand-800 font-semibold hover:bg-brand-50 transition">
-            Express Interest
-          </a>
-        </div>
-      </div>
-
-      <!-- Track 2: Small Business (Hidden by default) -->
-      <div id="track-business" class="hidden grid md:grid-cols-3 gap-8">
-        <div class="rounded-2xl border border-slate-200 p-7 flex flex-col justify-between bg-slate-50/60">
-          <div>
-            <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full mb-4">Team Training</span>
-            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Small Team Phishing &amp; Scam Workshop</h3>
-            <p class="text-3xl font-extrabold text-slate-900 mb-1">$699 <span class="text-base font-medium text-slate-500">flat fee</span></p>
-            <p class="text-sm text-slate-500 mb-5">90-minute live training for up to 15 staff</p>
-            <ul class="space-y-3 text-slate-700 text-base mb-6">
-              <li>• Spotting invoice fraud, CEO impersonation &amp; fake links</li>
-              <li>• Safe handling of customer data and e-Transfers</li>
-              <li>• Practical rules for AI tools &amp; staff personal phones</li>
-              <li>• Laminated "Before You Click" office checklist</li>
-            </ul>
-          </div>
-          <a href="#contact" onclick="preselectService('Small Team Phishing Workshop ($699)')" class="block text-center py-3 px-4 rounded-xl border border-brand-800 text-brand-800 font-semibold hover:bg-brand-50 transition">
-            Express Interest
-          </a>
-        </div>
-
-        <div class="rounded-2xl border-2 border-brand-800 p-7 flex flex-col justify-between bg-white shadow-md relative">
-          <span class="absolute -top-3.5 right-6 bg-brand-800 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">Owner Favorite</span>
-          <div>
-            <span class="inline-block text-xs font-bold uppercase tracking-wider text-accent-600 bg-teal-50 px-3 py-1 rounded-full mb-4">Baseline Audit</span>
-            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Small Business Cyber Health Check</h3>
-            <p class="text-3xl font-extrabold text-slate-900 mb-1">$399 <span class="text-base font-medium text-slate-500">flat fee</span></p>
-            <p class="text-sm text-slate-500 mb-5">Ideal for owner-operated firms (1–20 employees)</p>
-            <ul class="space-y-3 text-slate-700 text-base mb-6">
-              <li>• Review email domain security, MFA &amp; admin access</li>
-              <li>• Backup verification (ransomware recovery readiness)</li>
-              <li>• Office Wi-Fi, POS/payment &amp; shared device review</li>
-              <li>• Plain-English executive summary &amp; risk scorecard</li>
-            </ul>
-          </div>
-          <a href="#contact" onclick="preselectService('Small Business Cyber Health Check ($399)')" class="block text-center py-3 px-4 rounded-xl bg-brand-800 text-white font-semibold hover:bg-brand-700 transition">
-            Request Pilot Spot
-          </a>
-        </div>
-
-        <div class="rounded-2xl border border-slate-200 p-7 flex flex-col justify-between bg-slate-50/60">
-          <div>
-            <span class="inline-block text-xs font-bold uppercase tracking-wider text-slate-700 bg-slate-200 px-3 py-1 rounded-full mb-4">Policy &amp; Insurance</span>
-            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Cyber Insurance &amp; Incident Starter Kit</h3>
-            <p class="text-3xl font-extrabold text-slate-900 mb-1">$799 <span class="text-base font-medium text-slate-500">flat fee</span></p>
-            <p class="text-sm text-slate-500 mb-5">Complete baseline documentation &amp; implementation plan</p>
-            <ul class="space-y-3 text-slate-700 text-base mb-6">
-              <li>• Everything in the Small Business Cyber Health Check</li>
-              <li>• 1-page Emergency Incident Response Plan ("Who to call first")</li>
-              <li>• Essential Acceptable Use &amp; Password Policy templates</li>
-              <li>• Guided checklist for cyber insurance questionnaires</li>
-            </ul>
-          </div>
-          <a href="#contact" onclick="preselectService('Cyber Insurance & Incident Starter Kit ($799)')" class="block text-center py-3 px-4 rounded-xl border border-brand-800 text-brand-800 font-semibold hover:bg-brand-50 transition">
+          <a href="#contact" onclick="preselectEngagement('Cyber Insurance & Policy Starter ($799)')" class="block text-center py-3 px-4 rounded-lg border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-slate-100 transition">
             Express Interest
           </a>
         </div>
@@ -355,161 +271,157 @@
     </div>
   </section>
 
-  <!-- Hands-On Student Concierge Section -->
-  <section id="concierge" class="py-16 lg:py-20 bg-brand-900 text-white">
+  <!-- Guided Implementation / Vetted Tech Specialists -->
+  <section id="implementation" class="py-16 lg:py-20 bg-navy-900 text-white">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-300 bg-teal-950/80 border border-teal-800 px-3 py-1 rounded-full mb-4">
-            Optional Hands-On Implementation
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-3 py-1 rounded mb-4">
+            Optional Implementation Support
           </span>
           <h2 class="font-display font-bold text-2xl sm:text-4xl mb-4">
-            Know what needs fixing, but don't want to do it yourself?
+            Need hands-on help executing your checklist?
           </h2>
           <p class="text-base sm:text-lg text-slate-300 mb-6 leading-relaxed">
-            Many people tell us: <em>"My kids are too busy, or they just take over my phone without showing me."</em> After your workshop or checkup, you can optionally book a vetted local university tech specialist to sit beside you and configure everything step-by-step using our strict safety checklist.
+            Small business owners rarely have spare hours to configure MFA across ten staff accounts or segment an office guest network. Following your Health Check, you can deploy our vetted senior IT/cybersecurity university specialists to implement your checklist under strict supervision.
           </p>
           <div class="grid sm:grid-cols-2 gap-4 text-sm text-slate-200">
-            <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700">
-              <strong class="block text-white text-base mb-1">✓ Vetted &amp; Supervised</strong>
-              Background-checked senior IT/cybersecurity students trained in patient, respectful communication.
+            <div class="bg-navy-800 p-4 rounded-xl border border-slate-700">
+              <strong class="block text-white text-base mb-1">✓ Standardized Playbooks</strong>
+              Specialists follow our documented hardening checklists—no guesswork or unapproved changes.
             </div>
-            <div class="bg-slate-800/70 p-4 rounded-xl border border-slate-700">
-              <strong class="block text-white text-base mb-1">✓ You Stay in Control</strong>
-              You type your own master passwords. Our checklist ensures nobody ever leaves with your private credentials.
+            <div class="bg-navy-800 p-4 rounded-xl border border-slate-700">
+              <strong class="block text-white text-base mb-1">✓ Zero Credential Retention</strong>
+              Your team retains full ownership of all master passwords, recovery keys, and admin portals.
             </div>
           </div>
         </div>
-        <div class="lg:col-span-5 bg-white text-slate-900 p-6 sm:p-7 rounded-2xl shadow-lg">
-          <h3 class="font-display font-bold text-xl mb-3">Common "Done-With-You" Tasks</h3>
-          <ul class="space-y-3 text-base text-slate-700 border-b border-slate-200 pb-5 mb-5">
-            <li class="flex justify-between gap-4"><span>Password Manager Setup (1Password / Bitwarden)</span> <span class="font-semibold text-slate-900 shrink-0">$85</span></li>
-            <li class="flex justify-between gap-4"><span>Two-Factor Authentication (MFA) on Key Accounts</span> <span class="font-semibold text-slate-900 shrink-0">$75</span></li>
-            <li class="flex justify-between gap-4"><span>Home Router &amp; Smart Camera Lockdown</span> <span class="font-semibold text-slate-900 shrink-0">$110</span></li>
-            <li class="flex justify-between gap-4"><span>Phone, Tablet &amp; PC Update + Backup Tune-Up</span> <span class="font-semibold text-slate-900 shrink-0">$95</span></li>
+
+        <div class="lg:col-span-5 bg-white text-navy-900 p-7 rounded-xl shadow-lg">
+          <h3 class="font-display font-bold text-lg mb-4">Sample Implementation Modules</h3>
+          <ul class="space-y-3 text-sm sm:text-base text-slate-700 border-b border-slate-200 pb-5 mb-5">
+            <li class="flex justify-between gap-4"><span>Team Password Manager Rollout (up to 10 seats)</span> <span class="font-bold text-navy-900 shrink-0">$195</span></li>
+            <li class="flex justify-between gap-4"><span>Company-Wide MFA Enforcement (M365 / Google)</span> <span class="font-bold text-navy-900 shrink-0">$175</span></li>
+            <li class="flex justify-between gap-4"><span>Office Router, Guest Wi-Fi &amp; Camera Hardening</span> <span class="font-bold text-navy-900 shrink-0">$165</span></li>
+            <li class="flex justify-between gap-4"><span>Workstation Patch &amp; Cloud Backup Verification</span> <span class="font-bold text-navy-900 shrink-0">$150</span></li>
           </ul>
           <p class="text-xs text-slate-500">
-            *Proposed pilot pricing. Available exclusively after a workshop or safety checkup so you already understand every change being made.
+            *Proposed pilot rates. Scoped transparently after your baseline SMB Cyber Health Check.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Curriculum Preview -->
-  <section id="curriculum" class="py-16 lg:py-20">
+  <!-- Core Controls Covered -->
+  <section id="pillars" class="py-16 lg:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mb-12">
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mb-3">What We Cover in Plain English</h2>
-        <p class="text-base sm:text-lg text-slate-600">
-          Every topic is translated from technical jargon into practical daily habits and real-world risk management.
-        </p>
+        <span class="text-xs font-bold uppercase tracking-widest text-cobalt-600 block mb-2">Practical Defense</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mb-3">Six foundational controls every small business needs</h2>
+        <p class="text-slate-600 text-base sm:text-lg">Focused on the high-leverage habits that prevent 90%+ of small-business disruptions.</p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <div class="bg-white p-6 rounded-xl border border-slate-200">
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">1. Passwords Without Notebooks</h3>
-          <p class="text-slate-600 text-base">Why reusing one password is like using one key for your house, car, and safety deposit box—and how simple password managers solve it.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">1. Credential Hygiene &amp; Vaults</h3>
+          <p class="text-slate-600 text-sm sm:text-base">Eliminating shared spreadsheets and sticky-note logins across office staff and contractors.</p>
         </div>
         <div class="bg-white p-6 rounded-xl border border-slate-200">
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">2. Two-Factor Authentication (MFA)</h3>
-          <p class="text-slate-600 text-base">Adding a simple "second lock" to your email and bank accounts so a stolen password alone can never let a stranger in.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">2. Mandatory MFA Everywhere</h3>
+          <p class="text-slate-600 text-sm sm:text-base">Locking down primary email, accounting software, banking, and domain registrars with multi-factor authentication.</p>
         </div>
         <div class="bg-white p-6 rounded-xl border border-slate-200">
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">3. Spotting Phishing &amp; AI Scams</h3>
-          <p class="text-slate-600 text-base">How to recognize fake Canada Post/bank texts, Facebook marketplace traps, and modern AI voice-cloning phone calls.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">3. Phishing &amp; Payment Verification</h3>
+          <p class="text-slate-600 text-sm sm:text-base">Simple two-channel callback rules so nobody wires funds or changes payroll details based on a spoofed email.</p>
         </div>
         <div class="bg-white p-6 rounded-xl border border-slate-200">
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">4. Wi-Fi, Routers &amp; Cellular Data</h3>
-          <p class="text-slate-600 text-base">Understanding the difference between home Wi-Fi and mobile data, when public Wi-Fi is safe, and securing your home router.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">4. Network &amp; IoT Segmentation</h3>
+          <p class="text-slate-600 text-base">Separating guest Wi-Fi, office cameras, and smart devices from computers holding sensitive client records.</p>
         </div>
         <div class="bg-white p-6 rounded-xl border border-slate-200">
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">5. Smart Home &amp; Security Cameras</h3>
-          <p class="text-slate-600 text-base">Keeping indoor/outdoor cameras (like Wyze or Ring) and smart TVs private so strangers can't peek onto your network.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">5. Patching &amp; Device Lifecycle</h3>
+          <p class="text-slate-600 text-sm sm:text-base">Automating OS and browser updates across Windows, Mac, and mobile devices used for company email.</p>
         </div>
         <div class="bg-white p-6 rounded-xl border border-slate-200">
-          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">6. Software Updates &amp; AI Basics</h3>
-          <p class="text-slate-600 text-base">Why those annoying phone and computer update prompts are actually free security patches—plus safe, practical uses for AI.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">6. Safe AI &amp; Data Boundaries</h3>
+          <p class="text-slate-600 text-sm sm:text-base">Clear guidelines on what customer or financial data staff should never paste into public AI tools.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Feedback & Pilot Interest Form -->
+  <!-- Pilot Inquiry & Feedback Form -->
   <section id="contact" class="py-16 lg:py-20 bg-white border-t border-slate-200">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm">
-        <div class="mb-8">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-100 px-3 py-1 rounded-full mb-3">
-            Early Feedback &amp; Pilot Waitlist
-          </span>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mb-3">Would this be helpful for you, your parents, or your business?</h2>
-          <p class="text-base text-slate-600">
-            We are currently socializing this concept before our full launch. Let us know which session appeals to you, or share honest feedback on our pricing and topics.
-          </p>
-        </div>
+      <div class="bg-slate-50 rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-cobalt-700 bg-blue-50 px-3 py-1 rounded mb-3">
+          Pilot Program &amp; Feedback
+        </span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mb-3">Explore a pilot health check or share your feedback</h2>
+        <p class="text-slate-600 text-sm sm:text-base mb-8">
+          We are currently validating our pilot packages with Canadian small business owners. Let us know what challenges you face or whether these packages fit your needs.
+        </p>
 
-        <form id="pilot-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+        <form onsubmit="handleSubmit(event)" class="space-y-5">
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <label for="name" class="block text-sm font-semibold text-slate-800 mb-1.5">Your Name</label>
-              <input type="text" id="name" required placeholder="Jane Smith" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-600" />
+              <label for="name" class="block text-sm font-semibold text-navy-900 mb-1.5">Your Name</label>
+              <input type="text" id="name" required placeholder="David Miller" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-navy-900 focus:outline-none focus:ring-2 focus:ring-cobalt-600" />
             </div>
             <div>
-              <label for="email" class="block text-sm font-semibold text-slate-800 mb-1.5">Email Address</label>
-              <input type="email" id="email" required placeholder="jane@example.ca" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-600" />
+              <label for="email" class="block text-sm font-semibold text-navy-900 mb-1.5">Work Email</label>
+              <input type="email" id="email" required placeholder="david@company.ca" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-navy-900 focus:outline-none focus:ring-2 focus:ring-cobalt-600" />
             </div>
           </div>
 
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <label for="audience" class="block text-sm font-semibold text-slate-800 mb-1.5">I am inquiring as a...</label>
-              <select id="audience" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-600">
-                <option value="Individual / Adult 50+">Individual / Adult 50+</option>
-                <option value="Family Member (for Parents)">Family Member (for Parents)</option>
-                <option value="Small Business Owner">Small Business Owner</option>
-                <option value="Community / Seniors Organization">Community / Seniors Organization</option>
+              <label for="team-size" class="block text-sm font-semibold text-navy-900 mb-1.5">Team Size</label>
+              <select id="team-size" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-navy-900 focus:outline-none focus:ring-2 focus:ring-cobalt-600">
+                <option value="1-5 employees">1–5 employees</option>
+                <option value="6-15 employees">6–15 employees</option>
+                <option value="16-30 employees">16–30 employees</option>
+                <option value="Advisor / Partner inquiry">Advisor / Partner inquiry</option>
               </select>
             </div>
             <div>
-              <label for="interest" class="block text-sm font-semibold text-slate-800 mb-1.5">Session of Interest</label>
-              <select id="interest" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-600">
-                <option value="Personal Cyber Safety Checkup ($149)">Personal Cyber Safety Checkup ($149)</option>
-                <option value="Community / Group Workshop ($50/person)">Community / Group Workshop ($50/person)</option>
-                <option value="Home Network & Smart Device Review ($279)">Home Network &amp; Smart Device Review ($279)</option>
-                <option value="Small Business Cyber Health Check ($399)">Small Business Cyber Health Check ($399)</option>
-                <option value="Small Team Phishing Workshop ($699)">Small Team Phishing Workshop ($699)</option>
-                <option value="Just sharing feedback on the idea">Just sharing feedback on the idea</option>
+              <label for="engagement" class="block text-sm font-semibold text-navy-900 mb-1.5">Engagement of Interest</label>
+              <select id="engagement" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-navy-900 focus:outline-none focus:ring-2 focus:ring-cobalt-600">
+                <option value="SMB Cyber Health Check ($399)">SMB Cyber Health Check ($399)</option>
+                <option value="Staff Phishing & Scam Workshop ($699)">Staff Phishing &amp; Scam Workshop ($699)</option>
+                <option value="Cyber Insurance & Policy Starter ($799)">Cyber Insurance &amp; Policy Starter ($799)</option>
+                <option value="General feedback on the offering">General feedback on the offering</option>
               </select>
             </div>
           </div>
 
           <div>
-            <label for="message" class="block text-sm font-semibold text-slate-800 mb-1.5">Your Thoughts, Questions, or Pricing Feedback</label>
-            <textarea id="message" rows="4" placeholder="What is your biggest digital frustration? Does this pricing feel fair for the peace of mind?" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-600"></textarea>
+            <label for="notes" class="block text-sm font-semibold text-navy-900 mb-1.5">Notes, Questions, or Pricing Feedback</label>
+            <textarea id="notes" rows="4" placeholder="What is your biggest concern right now—staff phishing, backups, or cyber insurance requirements?" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-navy-900 focus:outline-none focus:ring-2 focus:ring-cobalt-600"></textarea>
           </div>
 
-          <button type="submit" class="w-full py-4 px-6 rounded-xl bg-brand-800 text-white font-bold text-lg hover:bg-brand-700 transition shadow-sm">
-            Send Feedback / Join Pilot List
+          <button type="submit" class="w-full py-3.5 px-6 rounded-lg bg-navy-900 text-white font-semibold text-base hover:bg-navy-800 transition shadow-sm">
+            Submit Pilot Inquiry
           </button>
         </form>
 
-        <div id="form-success" class="hidden mt-6 p-5 rounded-xl bg-teal-50 border border-teal-200 text-teal-900">
-          <p class="font-bold text-lg mb-1">Thank you for your feedback!</p>
-          <p class="text-sm">Your response has been prepared. If your email app didn't open automatically, you can reach us directly at <a href="mailto:hello@example.ca" class="underline font-semibold">hello@example.ca</a>.</p>
+        <div id="success-box" class="hidden mt-6 p-5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-950">
+          <p class="font-bold text-base mb-1">Inquiry Prepared</p>
+          <p class="text-sm">Your email client should open automatically. You can also reach us directly at <a href="mailto:hello@example.ca" class="underline font-semibold">hello@example.ca</a>.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-slate-900 text-slate-400 py-10 text-sm">
+  <footer class="bg-navy-950 text-slate-400 py-10 text-sm">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
       <div>
-        <span class="font-display font-bold text-white text-base">ClearPath Cyber</span> • Plain-English Digital Safety &amp; Education
+        <span class="font-display font-bold text-white text-base">Northbridge Cyber Advisory</span> • Practical SMB Risk &amp; Readiness
       </div>
       <div>
-        © 2026 ClearPath Cyber. Built for clarity, trust, and practical peace of mind.
+        © 2026 Northbridge Cyber. Built for clarity, resilience, and practical execution.
       </div>
     </div>
   </footer>
@@ -518,84 +430,51 @@
     function toggleMobileMenu() {
       const menu = document.getElementById('mobile-menu');
       const btn = document.getElementById('mobile-menu-btn');
-      const iconHamburger = document.getElementById('icon-hamburger');
-      const iconClose = document.getElementById('icon-close');
-
+      const openIcon = document.getElementById('icon-hamburger');
+      const closeIcon = document.getElementById('icon-close');
       const isHidden = menu.classList.contains('hidden');
-      if (isHidden) {
-        menu.classList.remove('hidden');
-        iconHamburger.classList.add('hidden');
-        iconClose.classList.remove('hidden');
-        btn.setAttribute('aria-expanded', 'true');
-      } else {
-        menu.classList.add('hidden');
-        iconHamburger.classList.remove('hidden');
-        iconClose.classList.add('hidden');
-        btn.setAttribute('aria-expanded', 'false');
-      }
+
+      menu.classList.toggle('hidden', !isHidden);
+      openIcon.classList.toggle('hidden', isHidden);
+      closeIcon.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
     }
 
     function closeMobileMenu() {
-      const menu = document.getElementById('mobile-menu');
-      const btn = document.getElementById('mobile-menu-btn');
-      const iconHamburger = document.getElementById('icon-hamburger');
-      const iconClose = document.getElementById('icon-close');
-
-      menu.classList.add('hidden');
-      iconHamburger.classList.remove('hidden');
-      iconClose.classList.add('hidden');
-      btn.setAttribute('aria-expanded', 'false');
+      document.getElementById('mobile-menu').classList.add('hidden');
+      document.getElementById('icon-hamburger').classList.remove('hidden');
+      document.getElementById('icon-close').classList.add('hidden');
+      document.getElementById('mobile-menu-btn').setAttribute('aria-expanded', 'false');
     }
 
-    function switchTrack(track) {
-      const personalEl = document.getElementById('track-personal');
-      const businessEl = document.getElementById('track-business');
-      const btnPersonal = document.getElementById('btn-personal');
-      const btnBusiness = document.getElementById('btn-business');
-
-      if (track === 'personal') {
-        personalEl.classList.remove('hidden');
-        businessEl.classList.add('hidden');
-        btnPersonal.className = 'px-4 sm:px-5 py-2.5 rounded-lg text-sm font-bold bg-brand-800 text-white shadow-sm transition';
-        btnBusiness.className = 'px-4 sm:px-5 py-2.5 rounded-lg text-sm font-bold text-slate-700 hover:text-slate-900 transition';
-      } else {
-        businessEl.classList.remove('hidden');
-        personalEl.classList.add('hidden');
-        btnBusiness.className = 'px-4 sm:px-5 py-2.5 rounded-lg text-sm font-bold bg-brand-800 text-white shadow-sm transition';
-        btnPersonal.className = 'px-4 sm:px-5 py-2.5 rounded-lg text-sm font-bold text-slate-700 hover:text-slate-900 transition';
-      }
-    }
-
-    function preselectService(serviceName) {
-      const select = document.getElementById('interest');
+    function preselectEngagement(val) {
+      const select = document.getElementById('engagement');
       for (let i = 0; i < select.options.length; i++) {
-        if (select.options[i].value === serviceName) {
+        if (select.options[i].value === val) {
           select.selectedIndex = i;
           break;
         }
       }
     }
 
-    function handleFormSubmit(e) {
+    function handleSubmit(e) {
       e.preventDefault();
       const name = document.getElementById('name').value;
       const email = document.getElementById('email').value;
-      const audience = document.getElementById('audience').value;
-      const interest = document.getElementById('interest').value;
-      const message = document.getElementById('message').value;
+      const teamSize = document.getElementById('team-size').value;
+      const engagement = document.getElementById('engagement').value;
+      const notes = document.getElementById('notes').value;
 
-      const subject = encodeURIComponent(`ClearPath Cyber Pilot Inquiry: ${interest}`);
-      const body = encodeURIComponent(
-        `Name: ${name}
+      const subject = encodeURIComponent(`Northbridge Cyber SMB Pilot Inquiry: ${engagement}`);
+      const body = encodeURIComponent(`Name: ${name}
 Email: ${email}
-Role: ${audience}
-Interested In: ${interest}
+Team Size: ${teamSize}
+Interest: ${engagement}
 
-Feedback / Notes:
-${message}`
-      );
+Notes:
+${notes}`);
 
-      document.getElementById('form-success').classList.remove('hidden');
+      document.getElementById('success-box').classList.remove('hidden');
       window.location.href = `mailto:hello@example.ca?subject=${subject}&body=${body}`;
     }
   </script>
